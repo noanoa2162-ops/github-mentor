@@ -1,0 +1,17 @@
+# סביבת Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.python-version
+
+# קבצי סביבה עם מפתחות — אסור להעלות לגיטהאב!
+.env
+.env.local
+.env*.local
+
+# קבצי Word/Excel זמניים
+~$*
+
+# IDE
+.vscode/
